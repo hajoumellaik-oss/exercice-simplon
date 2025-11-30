@@ -1,4 +1,4 @@
-# Part1 : nombre de lumières allumées (on/off)
+# Part1 : nombre de lumières allumées
 
 # Création de la grille 1000x1000, toutes éteintes
 gri = [[0 for _ in range(1000)] for _ in range(1000)]
